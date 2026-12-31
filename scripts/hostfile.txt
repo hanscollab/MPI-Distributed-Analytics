@@ -1,0 +1,14 @@
+10.194.12.54 # Member 4 (Auni - LAPTOP-464MP0TL)
+10.194.12.223 # Member 3 (Alia - LAPTOP-N47N186H)
+10.194.12.37 # Member 1 (Dayah - DESKTOP-NCRA4GM)
+10.194.12.118 # Member 2 (Adlina - DESKTOP-CJ9N2O2)
+
+1. Connect
+mpiexec -hosts 4 10.26.50.54 1 10.26.50.118 1 10.26.50.223 1 10.26.50.37 1 hostname
+mpiexec -host 10.26.50.54 -n 1 -wdir "C:\CSC580" "C:\CSC580\test_mpi.exe" : -host 10.26.50.223 -n 1 -wdir "C:\CSC580" "C:\CSC580\test_mpi.exe" : -host 10.26.50.37 -n 1 -wdir "C:\CSC580" "C:\CSC580\test_mpi.exe" : -host 10.26.50.118 -n 1 -wdir "D:\CSC580" "D:\CSC580\test_mpi.exe"
+
+2. Sequential test
+sequential_analytics.exe 1000000
+
+3.4 node
+mpiexec -hosts 4 10.26.50.54 1 10.26.50.118 1 10.26.50.223 1 10.26.50.37 1 -wdir C:\CSC580 mpi_analytics.exe 1000000
