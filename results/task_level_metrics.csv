@@ -1,0 +1,7 @@
+Task,Seq (ms),MPI 4-Nodes (ms),Speedup,Efficiency (%)
+Basic Stats,29.33,23863.06,0.0,0.03
+Histogram,21.21,24.53,0.86,21.62
+Sorting,1090.68,35564.0,0.03,0.77
+Correlation,118.03,4784.98,0.02,0.62
+Moving Avg,99.97,50.91,1.96,49.09
+Outliers,30.77,6.46,4.76,119.07
